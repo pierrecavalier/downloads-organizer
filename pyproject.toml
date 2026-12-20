@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "downloads-organizer"
+version = "1.0.0"
+description = "Tidy up the Downloads folder: group small files by title and delete large unused files."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+trash = ["send2trash"]   # real Recycle Bin on Windows
+
+[project.scripts]
+downloads-organizer = "downloads_organizer.__main__:main"
+
+[project.gui-scripts]
+downloads-organizer-gui = "downloads_organizer.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["downloads_organizer*"]
