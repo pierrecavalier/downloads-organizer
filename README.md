@@ -82,3 +82,7 @@ Tests: `python3 -m unittest` from this folder.
 
 "Last used" is the most recent of the last access and last modification dates.
 Some systems don't update the access date reliably: always check the list before applying.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
